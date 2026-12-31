@@ -1,1 +1,3 @@
-# BackYard-Kai9000 Dependencies (Pure Python Standard Library + lightweight)
+# BackYard-Kai9000 Dependencies
+# Core: Python 3.10+ Standard Library only (sqlite3, json, http, secrets, hashlib, datetime, os, sys, pathlib, typing, dataclasses, uuid)
+# Optional: python-dotenv for .env loading (pip install python-dotenv)
